@@ -21,7 +21,7 @@ ARG TARGETARCH
 RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH \
     go build -ldflags="-s -w -X main.version=${VERSION}" -o /sabon-mover ./cmd/sabon-mover
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates openssh-client tzdata
 COPY --from=restic /usr/bin/restic /usr/bin/restic
 COPY --from=rclone /usr/local/bin/rclone /usr/local/bin/rclone
