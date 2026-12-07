@@ -8,7 +8,7 @@ FROM restic/restic:0.20.0 AS restic
 # renovate: datasource=docker depName=rclone/rclone
 FROM rclone/rclone:1.76.0 AS rclone
 
-FROM alpine:3.24
+FROM alpine:3.25
 ARG TARGETPLATFORM
 RUN apk add --no-cache ca-certificates openssh-client tzdata
 COPY --from=restic /usr/bin/restic /usr/bin/restic

@@ -7,7 +7,7 @@
 # image that bundles zfs and sets `ENTRYPOINT ["zfs"]`; no sabon change needed.
 #
 # renovate: datasource=docker depName=alpine
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache util-linux-misc
 
 # nsenter resolves `zfs` via this PATH inside the host mount namespace, so it
