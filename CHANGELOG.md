@@ -4,6 +4,22 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [0.6.0](https://github.com/davidborzek/sabon/compare/v0.5.0...v0.6.0) (2026-12-26)
+
+
+### Features
+
+* add --target to the backup command ([#45](https://github.com/davidborzek/sabon/issues/45)) ([2f28b27](https://github.com/davidborzek/sabon/commit/2f28b27900fa4a1508755e979367e03599121d86))
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/urfave/cli/v3 to v3.15.0 ([#67](https://github.com/davidborzek/sabon/issues/67)) ([c33fbbc](https://github.com/davidborzek/sabon/commit/c33fbbcaf80277b667712a0a97f5349262e8dbf7))
+* **deps:** update module github.com/urfave/cli/v3 to v3.15.2 ([#68](https://github.com/davidborzek/sabon/issues/68)) ([a6d746d](https://github.com/davidborzek/sabon/commit/a6d746d954bd87d61672fe555b187d4a94038dca))
+* **deps:** update module github.com/urfave/cli/v3 to v3.16.0 ([#69](https://github.com/davidborzek/sabon/issues/69)) ([a4d6823](https://github.com/davidborzek/sabon/commit/a4d682325df006892c8402ba74aca24b30872c83))
+* **deps:** update module github.com/urfave/cli/v3 to v3.16.1 ([#70](https://github.com/davidborzek/sabon/issues/70)) ([7313b9a](https://github.com/davidborzek/sabon/commit/7313b9a83ef9749d1693ec251d762f8932ba4776))
+* **deps:** update module github.com/urfave/cli/v3 to v3.16.2 ([#71](https://github.com/davidborzek/sabon/issues/71)) ([8837932](https://github.com/davidborzek/sabon/commit/88379321a667c56d21a0463d8ea910bf60f090f5))
+
 ## [0.5.0](https://github.com/davidborzek/sabon/compare/v0.4.0...v0.5.0) (2026-10-23)
 
 
